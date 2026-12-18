@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MovieBead.FavsSite"
+             Title="Kedvencek">
+
+    <Grid RowDefinitions="Auto, *" Padding="20" RowSpacing="15">
+
+        <!-- FIX (Navbar) -->
+        <VerticalStackLayout Grid.Row="0" Spacing="15">
+            <HorizontalStackLayout Spacing="10" HorizontalOptions="Center">
+                <Button Text="MainSite" Clicked="OnNavigateToMainClicked" />
+                <Button Text="Favs" IsEnabled="False" />
+            </HorizontalStackLayout>
+        </VerticalStackLayout>
+
+        <!-- GÖRGETHETŐ (kedvencek listája) -->
+        <ScrollView Grid.Row="1">
+            <VerticalStackLayout x:Name="FavsContainerLayout" Spacing="10" />
+        </ScrollView>
+
+    </Grid>
+</ContentPage>

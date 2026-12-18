@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="FileHandler/MovieBead.Persist.csproj" Id="98fc6ee5-94e9-48e1-ae86-99f005913abd" />
+  <Project Path="MovieBead.Model/MovieBead.Model.csproj" />
+  <Project Path="MovieBead/MovieBead.csproj">
+    <Deploy Solution="Debug|*" />
+  </Project>
+</Solution>
